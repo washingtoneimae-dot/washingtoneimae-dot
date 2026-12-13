@@ -21,18 +21,7 @@ Started publishing in May 2026 — weekends only. Everything you see is ~8 weeke
 | [**5G SSB Observer**](https://github.com/washingtoneimae-dot/5g-ssb-whitepaper) *(whitepaper)* | Telecom tower structural health monitoring via BBU phase shift logs. Zero-hardware. |
 | **Trading Bot** *(private)* | Multi-strategy algorithmic trading on Bybit. 7 strategies including ATR stops, regime detection, correlation hedging, maker-only fills. |
 
-### My thesis
 
-*"The best way to predict the future is to stamp it on Bitcoin."*
-
-Every project I build is a variation on the same idea — take something real (a solar panel, a tower, a piece of code, a financial record), timestamp it immutably, and extract value from the proof. This works across domains:
-
-- **Bit Protocol** → timestamp the idea → IP defense
-- **SolDegarde** → timestamp sensor data → soiling model → cleaning ROI
-- **5G SSB** → timestamp phase logs → deflection trend → predictive maintenance
-- **Timestamped IP** → timestamp everything → verifiable prior-art chain
-
-One mechanism. Multiple domains. Same thesis.
 
 ### Stack
 
